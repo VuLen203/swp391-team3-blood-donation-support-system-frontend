@@ -1,0 +1,635 @@
+/* Root variables for consistent colors */
+:root {
+  --primary: #1d4a76;
+  --primary-light: #2a5c8a;
+  --primary-dark: #173b5f;
+  --accent: #e63946;
+  --accent-light: #f3686f;
+  --accent-dark: #d62828;
+  --blue: #4285f4;
+  --blue-dark: #3367d6;
+  --green: #34a853;
+  --green-dark: #2c8a42;
+  --yellow: #fbbc05;
+  --yellow-dark: #e0a800;
+  --red: #ea4335;
+  --red-dark: #d33426;
+  --neutral-50: #fafafa;
+  --neutral-100: #f5f5f5;
+  --neutral-200: #e0e0e0;
+  --neutral-300: #c1c1c1;
+  --neutral-400: #a1a1a1;
+  --neutral-500: #757575;
+  --neutral-600: #595959;
+  --neutral-700: #424242;
+  --neutral-800: #292929;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.15);
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  /* Thêm màu button mới */
+  --btn-color: #ebe3fd;
+  --btn-hover: #2196f3;
+}
+
+/* Blood Type Update Button Styling */
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--neutral-200);
+}
+
+.user-header h3 {
+  margin: 0;
+  color: var(--primary);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.blood-type-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.blood-type-display {
+  font-weight: 600;
+  color: var(--primary-dark);
+  background-color: var(--neutral-100);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--neutral-200);
+}
+
+.blood-type-update-btn {
+  background-color: var(--blue);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.blood-type-update-btn:hover {
+  background-color: var(--blue-dark);
+  transform: none;
+}
+
+/* Main Container Styling */
+.appointment-manager-container {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.appointment-manager-container h2 {
+  text-align: center;
+  color: var(--primary);
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  letter-spacing: 0.5px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+/* Search Container */
+.search-container {
+  max-width: 300px;
+  padding: 0 1rem;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 25px;
+  box-shadow: var(--shadow-md);
+  border: 2px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.search-box:focus-within {
+  border-color: var(--blue);
+  box-shadow: var(--shadow-lg);
+}
+
+.search-input {
+  width: 100%;
+  padding: 1rem 1.5rem 1rem 3rem;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  border-radius: 25px;
+  background: transparent;
+  color: var(--neutral-700);
+}
+
+.search-input::placeholder {
+  color: var(--neutral-400);
+  font-style: italic;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  font-size: 1.2rem;
+  color: var(--neutral-400);
+  pointer-events: none;
+}
+
+.search-results-info {
+  margin-top: 0.75rem;
+  text-align: center;
+  color: var(--neutral-600);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.search-results-info span {
+  background-color: var(--neutral-100);
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  border: 1px solid var(--neutral-200);
+}
+
+.appointment-manager-container h2:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--blue));
+  border-radius: 3px;
+}
+
+/* Appointment Card */
+.appointment-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Table Styling */
+.appointment-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 1.5rem;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.appointment-table table {
+  width: 100%;
+}
+
+.appointment-table th,
+.appointment-table td {
+  padding: 1rem 1.25rem;
+  text-align: left;
+  border-bottom: 1px solid var(--neutral-200);
+}
+
+.appointment-table th {
+  background-color: var(--primary);
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.appointment-table tbody tr {
+  transition: none;
+}
+
+.appointment-table tbody tr:hover {
+  background-color: var(--neutral-50);
+}
+
+/* Action Buttons - Đơn giản hóa */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+}
+
+.action-buttons button {
+  min-width: 125px;
+  width: 100%;
+  padding: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--primary-dark);
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  transition: none;
+  box-shadow: var(--shadow-sm);
+  background-color: var(--btn-color);
+}
+
+/* Xóa hover cho từng loại nút */
+.action-buttons button:first-child {
+  background-color: var(--btn-color);
+  color: var(--primary-dark);
+}
+
+.action-buttons button:nth-child(2) {
+  background-color: var(--btn-color);
+  color: var(--primary-dark);
+}
+
+.action-buttons button:nth-child(3) {
+  background-color: var(--btn-color);
+  color: var(--primary-dark);
+}
+
+.action-buttons button:last-child {
+  background-color: var(--btn-color);
+  color: var(--primary-dark);
+}
+
+/* Status Styling */
+.status-pending,
+.status-confirmed,
+.status-complete,
+.status-cancelled {
+  display: inline-block;
+  min-width: 100px;
+  padding: 0.4rem 0.75rem;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.3px;
+}
+
+.status-pending {
+  background-color: #fff8e1;
+  color: #f29900;
+  border: 1px solid rgba(242, 153, 0, 0.3);
+}
+
+.status-confirmed,
+.status-complete {
+  background-color: #e8f5e9;
+  color: var(--green);
+  border: 1px solid rgba(52, 168, 83, 0.3);
+}
+
+.status-cancelled {
+  background-color: #ffebee;
+  color: var(--red);
+  border: 1px solid rgba(234, 67, 53, 0.3);
+}
+
+/* Detail Modal Styling */
+.booking-details {
+  padding: 1.25rem;
+  color: var(--neutral-700);
+  font-size: 0.95rem;
+}
+
+.detail-row {
+  padding: 0.875rem 0;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--neutral-200);
+  transition: none;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row strong {
+  min-width: 135px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.detail-card {
+  background-color: var(--neutral-50);
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin: 1.25rem 0;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--neutral-200);
+}
+
+.detail-card .detail-row {
+  padding: 0.75rem 0;
+  border-bottom: 1px dashed var(--neutral-200);
+}
+
+.detail-card .detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row .status-pending,
+.detail-row .status-confirmed,
+.detail-row .status-cancelled,
+.detail-row .status-complete {
+  min-width: auto;
+}
+
+.detail-row:hover {
+  background-color: var(--neutral-100);
+  border-radius: 4px;
+  padding-left: 0.5rem;
+}
+
+/* Modal Styling */
+.modal-header {
+  background: #1d4a76; /* Màu đặc thay vì gradient */
+  color: white;
+  border-radius: 8px 8px 0 0;
+  padding: 1.5rem;
+  position: relative;
+  border-bottom: none;
+  width: 100%;
+}
+
+.modal-title {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+/* Tạo đường gạch dưới tinh tế cho header */
+.modal-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Nút đóng màu trắng */
+.modal-header .btn-close {
+  background-color: transparent;
+  opacity: 0.8;
+  filter: brightness(5);
+  padding: 0.75rem;
+}
+
+.modal-header .btn-close:hover {
+  opacity: 1;
+  transform: none;
+  transition: all 0.3s ease;
+}
+
+/* Thêm icon trước tiêu đề */
+.modal-title::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  background-color: white;
+  border-radius: 50%;
+  margin-right: 12px;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+}
+
+/* Modal Footer */
+.modal-footer {
+  border-top: 1px solid var(--neutral-200);
+  padding: 1rem 1.25rem;
+}
+
+.modal-footer .btn-secondary {
+  background-color: var(--btn-color);
+  color: var(--primary-dark);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: none;
+}
+
+button.btn-secondary {
+  background-color: var(--btn-color);
+  color: var(--primary-dark);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  margin-top: 12px;
+  font-weight: 500;
+  transition: none;
+}
+
+/* Survey Modal Styling */
+.modal-body ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.modal-body ul li {
+  background-color: var(--neutral-50);
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  border-left: 4px solid var(--blue);
+  box-shadow: var(--shadow-sm);
+  transition: none;
+}
+
+.modal-body ul li:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.modal-body ul li strong:first-child {
+  display: block;
+  color: var(--primary);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid var(--neutral-200);
+  padding-bottom: 0.75rem;
+}
+
+.modal-body ul li strong:nth-child(3) {
+  color: var(--neutral-800);
+  margin-right: 5px;
+  font-weight: 600;
+}
+
+.modal-body ul li span {
+  display: block;
+  margin-top: 0.875rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--neutral-200);
+  color: var(--neutral-600);
+}
+
+.modal-body ul li span strong {
+  color: var(--red);
+  margin-right: 5px;
+  font-weight: 600;
+}
+
+/* Modal content */
+.modal-content {
+  border-radius: 10px;
+  overflow: hidden;
+  border: none;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-header.survey-header {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+}
+
+.modal-title.survey-title {
+  font-weight: 700;
+}
+
+.modal-header .btn-close {
+  color: white;
+  opacity: 0.8;
+  filter: brightness(5);
+}
+
+.modal-header .btn-close:hover {
+  opacity: 1;
+}
+
+/* Custom scrollbar */
+.modal-body {
+  max-height: 70vh;
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+.modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal-body::-webkit-scrollbar-track {
+  background: var(--neutral-100);
+  border-radius: 4px;
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+  background: var(--neutral-300);
+  border-radius: 4px;
+}
+
+.modal-body::-webkit-scrollbar-thumb:hover {
+  background: var(--neutral-400);
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  .appointment-manager-container h2 {
+    font-size: 2rem;
+  }
+
+  .action-buttons button {
+    min-width: 110px;
+    padding: 0.625rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .appointment-manager-container {
+    padding: 1.5rem 1rem;
+  }
+
+  .appointment-manager-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .search-container {
+    padding: 0 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .search-input {
+    padding: 0.875rem 1.25rem 0.875rem 2.75rem;
+    font-size: 0.95rem;
+  }
+
+  .search-icon {
+    left: 0.875rem;
+    font-size: 1.1rem;
+  }
+
+  .user-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .blood-type-section {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .blood-type-update-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .appointment-table th,
+  .appointment-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .status-pending,
+  .status-confirmed,
+  .status-complete,
+  .status-cancelled {
+    min-width: 80px;
+    padding: 0.3rem 0.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .appointment-manager-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .detail-row strong {
+    margin-bottom: 0.3rem;
+  }
+
+  .modal-title {
+    font-size: 1.1rem;
+  }
+}

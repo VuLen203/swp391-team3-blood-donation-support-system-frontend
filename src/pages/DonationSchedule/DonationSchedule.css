@@ -1,0 +1,449 @@
+.donation-schedule-page {
+  max-width: 1200px;
+  margin: 40px auto 70px;
+  padding: 0 20px;
+  font-family: "Roboto", "Segoe UI", Arial, sans-serif;
+}
+
+/* Page title */
+.donation-schedule-page h1 {
+  color: #b30000;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.donation-schedule-page h1:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: #b30000;
+}
+
+/* Redesigned Search Section */
+
+.search-bar {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  margin-bottom: 35px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.search-bar h3 {
+  display: none;
+}
+.search-inputs {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.search-inputs:before {
+  content: "Search schedule";
+  display: flex;
+  align-items: center;
+  color: #b30000;
+  font-weight: 600;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.search-name-wrapper {
+  position: relative;
+  flex: 2;
+  min-width: 280px;
+}
+
+.search-name {
+  width: 100%;
+  padding: 12px 20px 12px 45px;
+  border: 1px solid #e0e0e0;
+  border-radius: 25px;
+  font-size: 15px;
+  background-color: #f9f9f9;
+  transition: all 0.2s ease;
+}
+
+.search-name:focus {
+  background-color: #fff;
+  border-color: #b30000;
+  box-shadow: 0 0 0 3px rgba(179, 0, 0, 0.1);
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #b30000;
+  pointer-events: none;
+}
+
+.search-date-wrapper {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+}
+
+.date-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none;
+}
+
+.search-date {
+  width: 100%;
+  padding: 12px 20px 12px 45px;
+  border: 1px solid #e0e0e0;
+  border-radius: 25px;
+  font-size: 15px;
+  background-color: #f9f9f9;
+  transition: all 0.2s ease;
+}
+
+.search-date:focus {
+  background-color: #fff;
+  border-color: #b30000;
+  box-shadow: 0 0 0 3px rgba(179, 0, 0, 0.1);
+  outline: none;
+}
+
+/* Enhanced clear button */
+.search-clear-btn {
+  border: 1px solid #b30000;
+  background-color: #fff;
+  color: #b30000;
+  border-radius: 25px;
+  padding: 12px 24px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.search-clear-btn:hover {
+  background-color: #b30000;
+  color: white;
+}
+
+.search-clear-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Schedule containers */
+.donation-schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.schedule-container {
+  display: flex;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 0;
+  border-left: 4px solid #b30000;
+}
+
+.schedule-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.schedule-detail {
+  flex: 2;
+  padding: 25px;
+  position: relative;
+}
+
+.schedule-total {
+  flex: 1;
+  padding: 25px;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-left: 1px solid #f0f0f0;
+}
+
+/* Schedule details styling */
+.schedule-detail ul {
+  margin: 0;
+  padding: 0;
+}
+
+.schedule-detail li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+  color: #444;
+}
+
+.schedule-detail li:last-child {
+  margin-bottom: 0;
+}
+
+.schedule-detail strong {
+  color: #333;
+  font-weight: 600;
+}
+
+/* Center name styling */
+.schedule-detail li:first-child strong {
+  color: #b30000;
+  font-size: 20px;
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* Time slots styling */
+.schedule-detail ul ul {
+  margin-top: 5px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.schedule-detail ul ul li {
+  background-color: #f0f0f0;
+  padding: 6px 12px;
+  border-radius: 30px;
+  margin-bottom: 0;
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Blood need styling */
+.schedule-detail li:nth-child(4) {
+  margin-bottom: 15px;
+}
+
+.schedule-detail li:nth-child(4) strong {
+  margin-right: 5px;
+}
+
+/* Registration section */
+.schedule-total-icon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.schedule-total-icon svg {
+  color: #b30000;
+  font-size: 20px;
+}
+
+.schedule-total-count {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Book now button */
+.schedule-button {
+  background: linear-gradient(to right, #b30000, #d32f2f);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(179, 0, 0, 0.15);
+  margin-top: 5px;
+}
+
+.schedule-button:hover:not([disabled]) {
+  background: linear-gradient(to right, #a30000, #c62828);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(179, 0, 0, 0.2);
+}
+
+.schedule-button:active:not([disabled]) {
+  transform: translateY(0);
+}
+
+.schedule-button[disabled] {
+  background: #e0e0e0;
+  color: #999;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Eligibility warning */
+.schedule-total div[style*="color: orange"] {
+  background-color: #fff8e1;
+  color: #f57c00 !important;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  border-left: 4px solid #ffa000;
+  margin-top: 15px !important;
+}
+
+/* No schedules available */
+.no-schedule {
+  text-align: center;
+  padding: 40px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+  width: 100%;
+  border: 1px dashed #ddd;
+}
+
+/* Login prompt */
+.login-prompt {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.login-prompt h4 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+/* Loading state */
+.donation-schedule-page
+  > div:first-of-type:not(.donation-schedule-header):not(.login-prompt) {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+  font-size: 16px;
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  .search-inputs:before {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .search-inputs {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .schedule-container {
+    flex-direction: column;
+  }
+
+  .schedule-total {
+    border-left: none;
+    border-top: 1px solid #f0f0f0;
+  }
+
+  .donation-schedule-page h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .search-bar {
+    padding: 20px;
+  }
+
+  .search-bar h3 {
+    font-size: 20px;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.schedule-container {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+.schedule-container:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.schedule-container:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.schedule-container:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.schedule-container:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.schedule-container:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+/* Badge for blood types needed */
+.blood-type-badge {
+  display: inline-block;
+  background-color: rgba(179, 0, 0, 0.1);
+  color: #b30000;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+  margin-right: 8px;
+  margin-bottom: 5px;
+}
+
+/* Animation for inputs */
+@keyframes focusAnimation {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.01);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.search-name:focus,
+.search-date:focus {
+  animation: focusAnimation 0.3s ease;
+}

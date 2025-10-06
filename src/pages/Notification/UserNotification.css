@@ -1,0 +1,175 @@
+/* Main container styles */
+.notification-wrapper {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+/* Toolbar styles */
+.notification-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.notification-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin: 0;
+}
+
+/* Notification list container */
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+/* Individual notification card */
+.notification-card {
+  display: flex;
+  align-items: flex-start;
+  padding: 1.2rem;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  transition: all 0.2s ease;
+  position: relative;
+  border-left: 4px solid transparent;
+}
+
+.notification-card:hover {
+  background-color: #f3f4f6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Unread notification styles */
+.notification-card.UNREAD {
+  background-color: #f0f7ff;
+  border-left: 4px solid #3182ce;
+}
+
+.notification-card.UNREAD:hover {
+  background-color: #e6f0fd;
+}
+
+/* Notification icon styles */
+.notification-icon {
+  margin-right: 1rem;
+  position: relative;
+  font-size: 1.3rem;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #e6f0fd;
+  border-radius: 50%;
+  color: #3182ce;
+}
+
+/* Unread dot indicator */
+.dot {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 10px;
+  height: 10px;
+  background-color: #e53e3e;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+/* Notification content styles */
+.notification-content {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+.note-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin: 0 0 0.4rem 0;
+}
+
+.note-message {
+  font-size: 0.95rem;
+  color: #4a5568;
+  margin: 0 0 0.8rem 0;
+  line-height: 1.5;
+}
+
+.note-date, .note-time {
+  font-size: 0.8rem;
+  color: #718096;
+  margin-right: 0.8rem;
+}
+
+/* Actions button styles */
+.notification-actions {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.menu-button {
+  background: none;
+  border: none;
+  color: #a0aec0;
+  font-size: 1.3rem;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.menu-button:hover {
+  background-color: #e2e8f0;
+  color: #e53e3e;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .notification-wrapper {
+    margin: 1rem;
+    padding: 1rem;
+  }
+  
+  .notification-card {
+    padding: 1rem;
+  }
+  
+  .notification-icon {
+    margin-right: 0.8rem;
+  }
+  
+  .icon {
+    width: 35px;
+    height: 35px;
+    font-size: 1.1rem;
+  }
+  
+  .note-title {
+    font-size: 1rem;
+  }
+  
+  .note-message {
+    font-size: 0.9rem;
+  }
+}

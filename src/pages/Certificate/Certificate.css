@@ -1,0 +1,179 @@
+.certificate-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  width: 100%;
+  background: #fdf6f3;
+  z-index: 9999;
+}
+
+.certificate {
+  width: 100%;
+  max-width: 1000px;
+  background: white;
+  border: 10px solid #cf4327;
+  padding: 50px 40px;
+  position: relative;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  font-family: "Georgia", serif;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+
+.certificate::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='%23cf4327' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+
+.certificate::after {
+  content: "";
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  width: 100px;
+  height: 100px;
+  border: 2px dashed #cf4327;
+  border-radius: 50%;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.logo-header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+.cert-logo-center {
+  height: 80px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.certificate-title {
+  text-align: center;
+  color: #cf4327;
+  font-size: 36px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.certificate-title::after {
+  content: "";
+  display: block;
+  width: 220px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #cf4327, transparent);
+  margin: 12px auto 0;
+}
+
+.cert-name {
+  font-family: "Great Vibes", cursive;
+  font-size: 56px;
+  font-weight: bold;
+  color: #ecae11;
+  text-align: center;
+  margin: 30px 0 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.cert-text-underName {
+  font-size: 20px;
+  text-align: center;
+  color: #555;
+  margin: 10px auto 30px;
+  max-width: 600px;
+  line-height: 1.6;
+  position: relative;
+  z-index: 1;
+}
+
+.cert-body {
+  font-size: 18px;
+  text-align: center;
+  color: #333;
+  line-height: 1.75;
+  margin: 20px 0 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.cert-body strong {
+  color: #cf4327;
+}
+
+.certificate-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  padding: 0 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.cert-signature {
+  flex: 1;
+  text-align: center;
+}
+
+.cert-signature-line {
+  width: 250px;
+  height: 1px;
+  background-color: #333;
+  margin: 0 auto 10px;
+}
+
+.cert-signature-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+}
+
+.cert-signature-title {
+  font-size: 14px;
+  color: #777;
+  margin-top: 4px;
+}
+
+
+.certificate-logo {
+  max-width: 100px;
+}
+
+.cert-logo {
+  max-width: 100%;
+  height: auto;
+  border-radius: 100%;
+}
+
+
+.certificate-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  transform: translate(-50%, -50%);
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23cf4327' fill-opacity='0.03' fill-rule='evenodd'%3E%3Cpath d='M0 20L20 0v20H0zm20 0l20-20v20H20zm0 20L0 20h20v20zm20 0L20 20h20v20z'/%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+  z-index: 0;
+}
